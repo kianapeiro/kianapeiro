@@ -72,12 +72,33 @@ MSc candidate in Reservoir Engineering and dual-degree BSc Computer Engineering 
 
 ## 📦 Public Repositories
 
+**AI / Machine Learning**
 | Repository | What's inside |
 |---|---|
+| [computational-intelligence-projects](https://github.com/kianapeiro/computational-intelligence-projects) | `mytorch` NN framework from scratch · CNN on FER2013 · evolutionary Tetris agent |
+| [ai-minor-projects](https://github.com/kianapeiro/ai-minor-projects) | Search-algorithm game agent (BFS → A*) and dynamic programming / Q-learning on Taxi-v3 |
+
+**Robotics & Hardware**
+| Repository | What's inside |
+|---|---|
+| [robotics-course-projects](https://github.com/kianapeiro/robotics-course-projects) | TurtleBot3 ROS/Gazebo homeworks + maze-solving final project |
+| [computer-architecture-labs](https://github.com/kianapeiro/computer-architecture-labs) | VHDL labs building a basic computer (ALU, control unit, memory) |
+| [logic-circuits-labs](https://github.com/kianapeiro/logic-circuits-labs) | Verilog experiments: adders, BCD counters, FSMs, registers |
+| [microprocessors-projects](https://github.com/kianapeiro/microprocessors-projects) | Arduino + Proteus microprojects and interrupt-programming reports |
+
+**Software & Algorithms**
+| Repository | What's inside |
+|---|---|
+| [software-engineering-microservice](https://github.com/kianapeiro/software-engineering-microservice) | Django + Docker listening-exam management microservice (group project) |
+| [algorithm-design-homeworks](https://github.com/kianapeiro/algorithm-design-homeworks) | C++ solutions for 7 algorithm-design assignments |
 | [multimedia-final-project](https://github.com/kianapeiro/multimedia-final-project) | Flask movie-streaming catalog demonstrating Local, DASH, HLS and CDN delivery |
 | [multimedia-minor-projects](https://github.com/kianapeiro/multimedia-minor-projects) | Dithering (Floyd–Steinberg, ordered), image compression (Huffman, RLE), OpenCV notebooks |
-| [ai-minor-projects](https://github.com/kianapeiro/ai-minor-projects) | Search-algorithm game agent (BFS → A*) and dynamic programming / Q-learning on Taxi-v3 |
 | [theory-of-languages-projects](https://github.com/kianapeiro/theory-of-languages-projects) | Regex→NFA construction, CFG→NPDA, and Turing-machine simulators in Python |
+
+**Petroleum × Code**
+| Repository | What's inside |
+|---|---|
+| [reservoir-modeling-homeworks](https://github.com/kianapeiro/reservoir-modeling-homeworks) | Two-phase flow numerical simulation, ECLIPSE decks, pressure-distribution solvers |
 | [kianapeiro.github.io](https://github.com/kianapeiro/kianapeiro.github.io) | This website — my portfolio |
 
 *Thesis and industry-collaboration repositories are kept private.*
