@@ -209,8 +209,8 @@ Aggregated by code volume over **all** owned repositories — including the priv
 - **Research Assistant**, Petroleum Engineering Dept., AUT — 2021–present
 - **Teaching Assistant** (9 courses, two departments): Reservoir Fluid Properties · Oil & Gas Reservoir Engineering (1) · Oil & Gas Production Engineering · Well Stimulation · Advanced Engineering Mathematics (MSc) · Fundamentals of Computer Programming (C) · Applied Linear Algebra · Data Mining · Internet of Things
 - **Editor-in-Chief**, Petroleum Engineering Scientific Association Journal — 2025–present
-- **Intern — MAPSA Technology Center (MTC)**, AcidPro acid-stimulation simulation software — Summer 2024
-- **Intern — ICOFC (Iranian Central Oil Fields Company)**, Reservoir Systems Department — Summer 2022
+- **Intern — MAPSA Technology Center (MTC)** — Summer 2024: built **StimPro, a LAS well-log viewer & layer editor** (C#/.NET, 3 shipped Visual Studio solutions) used alongside the AcidPro stimulation toolchain; tested AcidPro simulation workflows
+- **Intern — ICOFC (Iranian Central Oil Fields Company)**, Reservoir Systems Department — Summer 2022: analyzed reservoir performance data for central-Iran oil fields; supported simulation and history-matching workflows
 - Member, **SPE AUT Chapter** · **Iran National Elites Foundation** · Student Faculty Councils (Petroleum & Computer Engineering)
 
 ---
@@ -218,6 +218,8 @@ Aggregated by code volume over **all** owned repositories — including the priv
 <div align="center">
 
 **Thanks for visiting!** Let's connect — [email](mailto:kiana.peiro80@gmail.com) · [website](https://kianapeiro.github.io)
+
+<sub>last updated November 2026</sub>
 
 </div>
 
