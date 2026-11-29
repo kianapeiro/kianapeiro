@@ -175,13 +175,6 @@ flowchart LR
 
 <div align="center">
 
-<a href="https://github.com/kianapeiro">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=kianapeiro&locale=en&hide_border=true&background=0D1117&ring=58A6FF&fire=F0883E&sideStreakColor=1F6FEB&currStreakNum=58A6FF&currStreakLabel=58A6FF&sideNums=58A6FF&sideLabels=8B949E&dates=8B949E" />
-    <img src="https://streak-stats.demolab.com?user=kianapeiro&locale=en&hide_border=true&background=FFFFFF&border=D0D7DE&ring=0969DA&fire=FB8C00&sideStreakColor=0969DA&currStreakNum=0969DA&currStreakLabel=0969DA&sideNums=0969DA&sideLabels=24292F&dates=57606A" alt="GitHub contribution streak" />
-  </picture>
-</a>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kianapeiro&theme=github_dark" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kianapeiro&theme=github" alt="Profile details" />
@@ -189,11 +182,6 @@ flowchart LR
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kianapeiro&theme=github_dark" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kianapeiro&theme=github" alt="Productive time" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kianapeiro&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=github_dark" />
-  <img src="https://github-readme-stats.vercel.app/api?username=kianapeiro&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=default" alt="GitHub stats — includes private repository activity" />
 </picture>
 
 <a href="https://github.com/kianapeiro">
