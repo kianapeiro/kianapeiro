@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="kitten.svg" width="150" alt="pixel black-and-white kitten with a red bow">
-
-### Kiana Peiro Ahmady Langeroudy
+<img src="opening-banner.svg" width="100%" alt="Kiana Peiro Ahmady Langeroudy - pixel black-and-white kitten with a red bow on a network mesh">
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=15&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Petroleum+Engineer+(Reservoir)+%C3%97+Computer+Engineer;AI%2FML+for+subsurface+applications;Physics-informed+methods+%C2%B7+Fracture+networks+%C2%B7+Reservoir+modeling)](https://github.com/kianapeiro)
 
