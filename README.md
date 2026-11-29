@@ -2,7 +2,7 @@
 
 ### Kiana Peiro Ahmady Langeroudy
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Petroleum+Engineer+(Reservoir)+%C3%97+Computer+Engineer;AI%2FML+for+subsurface+applications;Physics-informed+methods+%C2%B7+Fracture+networks+%C2%B7+Reservoir+modeling)](https://github.com/kianapeiro)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Petroleum+Engineer+(Reservoir)+%C3%97+Computer+Engineer;AI%2FML+for+subsurface+applications;Physics-informed+methods+%C2%B7+Fracture+networks+%C2%B7+Reservoir+modeling)](https://github.com/kianapeiro)
 
 [![Profile views](https://komarev.com/ghpvc/?username=kianapeiro&color=58A6FF&style=flat-square&label=PROFILE+VIEWS)](https://github.com/kianapeiro)
 [![Email](https://img.shields.io/badge/Email-kiana.peiro80%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kiana.peiro80@gmail.com)
@@ -175,14 +175,33 @@ flowchart LR
 
 <div align="center">
 
-[![GitHub streak](https://streak-stats.demolab.com?user=kianapeiro&locale=en&hide_border=true&background=0D1117&ring=58A6FF&fire=F0883E&sideStreakColor=1F6FEB&currStreakLabel=58A6FF)](https://github.com/kianapeiro)
+<a href="https://github.com/kianapeiro">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=kianapeiro&locale=en&hide_border=true&background=0D1117&ring=58A6FF&fire=F0883E&sideStreakColor=1F6FEB&currStreakNum=58A6FF&currStreakLabel=58A6FF&sideNums=58A6FF&sideLabels=8B949E&dates=8B949E" />
+    <img src="https://streak-stats.demolab.com?user=kianapeiro&locale=en&hide_border=true&background=FFFFFF&border=D0D7DE&ring=0969DA&fire=FB8C00&sideStreakColor=0969DA&currStreakNum=0969DA&currStreakLabel=0969DA&sideNums=0969DA&sideLabels=24292F&dates=57606A" alt="GitHub contribution streak" />
+  </picture>
+</a>
 
-![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kianapeiro&theme=github_dark)
-![Productive time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kianapeiro&theme=github_dark)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kianapeiro&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kianapeiro&theme=github" alt="Profile details" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kianapeiro&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kianapeiro&theme=github" alt="Productive time" />
+</picture>
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=kianapeiro&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=github_dark)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kianapeiro&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=github_dark" />
+  <img src="https://github-readme-stats.vercel.app/api?username=kianapeiro&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=default" alt="GitHub stats — includes private repository activity" />
+</picture>
 
-[![Trophies](https://github-profile-trophy.vercel.app/?username=kianapeiro&row=1&margin-w=8&theme=github_dark&no-frame=true)](https://github.com/kianapeiro)
+<a href="https://github.com/kianapeiro">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=kianapeiro&row=1&margin-w=8&theme=github_dark&no-frame=true" />
+    <img src="https://github-profile-trophy.vercel.app/?username=kianapeiro&row=1&margin-w=8&no-frame=true" alt="GitHub profile trophies" />
+  </picture>
+</a>
 
 </div>
 
