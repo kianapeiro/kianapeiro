@@ -77,6 +77,9 @@ flowchart LR
 
 ## 🛠 Technologies I Use
 
+**Primary stack** — Python (ML / scientific computing) · C · ECLIPSE & PETREL · Geolog — used daily on research and course work. Full toolkit below.
+
+
 <div align="center">
 
 **Programming & Software Engineering**
