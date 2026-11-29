@@ -2,7 +2,7 @@
 
 ### Kiana Peiro Ahmady Langeroudy
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Petroleum+Engineer+(Reservoir)+%C3%97+Computer+Engineer;AI%2FML+for+subsurface+applications;Physics-informed+methods+%C2%B7+Fracture+networks+%C2%B7+Reservoir+modeling)](https://github.com/kianapeiro)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Petroleum+Engineer+(Reservoir)+%C3%97+Computer+Engineer;AI%2FML+for+subsurface+applications;Physics-informed+methods+%C2%B7+Fracture+networks+%C2%B7+Reservoir+modeling)](https://github.com/kianapeiro)
 
 [![Profile views](https://komarev.com/ghpvc/?username=kianapeiro&color=58A6FF&style=flat-square&label=PROFILE+VIEWS)](https://github.com/kianapeiro)
 [![Email](https://img.shields.io/badge/Email-kiana.peiro80%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kiana.peiro80@gmail.com)
