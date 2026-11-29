@@ -66,6 +66,15 @@ flowchart LR
 
 ---
 
+## 🔬 Research — narrative & publications
+
+**My research moved in one line: first fluids, then rock, now fractures.** It started with a practical question — empirical PVT correlations each fit one region and one era of data — so I compared fifteen of them property-by-property during my internship, then replaced correlation-selection with machine learning (first-author, *Scientific Reports* 2023). That raised the next question: if ML can replace fluid correlations, can it characterize the rock itself? Which led to CNN-based digital-rock evaluation, and now to **fractures** — where labels are noisy, physics matters, and the subsurface stops forgiving sloppy validation.
+
+1. **K. Peiro Ahmady Langeroudy** et al., [**Enhanced intelligent approach for determination of crude oil viscosity at reservoir conditions**](https://www.nature.com/articles/s41598-023-28770-2) — *Scientific Reports* (Nature Portfolio), Jan 2023 · **first author**
+2. P. Kharazi Esfahani et al., [**Enhanced machine learning–ensemble method for estimation of oil formation volume factor at reservoir conditions**](https://www.nature.com/articles/s41598-023-42469-4) — *Scientific Reports* (Nature Portfolio), Sep 2023 · second author
+3. M. R. Khorsand Movaghar et al., [**Adopting a Residual-Energy-Based Approach to Calculate the Solubility Parameters of n-Alkanes**](https://onlinelibrary.wiley.com/doi/10.1002/ceat.202100535) — *Chemical Engineering and Technology*, Mar 2022 · third author
+4. **Review of RMR System Development Process and Practical Experiences of its Implementation** — *Oil and Gas Exploration & Production Journal* (Iran), Dec 2022 · second author
+
 ## 🛠 Technologies I Use
 
 <div align="center">
